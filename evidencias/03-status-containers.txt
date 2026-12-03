@@ -1,0 +1,3 @@
+NAME              IMAGE                    COMMAND                  SERVICE       CREATED          STATUS                   PORTS
+erp_db_lab        mariadb:10.11            "docker-entrypoint.s…"   erp-db        10 seconds ago   Up 9 seconds             3306/tcp
+uptime_kuma_lab   louislam/uptime-kuma:1   "/usr/bin/dumb-init …"   uptime-kuma   10 seconds ago   Up 9 seconds (healthy)   0.0.0.0:3001->3001/tcp, [::]:3001->3001/tcp

@@ -1,0 +1,26 @@
+services:
+  erp-db:
+    image: mariadb:10.11
+    container_name: erp_db_lab
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?defina no .env}
+      MYSQL_DATABASE: erp_lab
+      MYSQL_USER: usuario_erp
+      MYSQL_PASSWORD: ${DB_USER_PASSWORD:?defina no .env}
+    volumes:
+      - erp_data:/var/lib/mysql
+      - ../seed:/docker-entrypoint-initdb.d:ro
+    networks: [rede_devops]
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: uptime_kuma_lab
+    restart: unless-stopped
+    volumes: [kuma_data:/app/data]
+    ports: ["127.0.0.1:3001:3001"]
+    networks: [rede_devops]
+volumes:
+  erp_data:
+  kuma_data:
+networks:
+  rede_devops:

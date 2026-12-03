@@ -1,0 +1,3 @@
+total 8,0K
+-rw-rw-r-- 1 rtenorio docker 1,2K Dec  3 17:47 erp_lab_2026-12-03_1747.sql.gz
+-rw-rw-r-- 1 rtenorio docker  105 Dec  3 17:47 erp_lab_2026-12-03_1747.sql.gz.sha256

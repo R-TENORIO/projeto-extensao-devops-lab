@@ -1,0 +1,6 @@
+CREATE TABLE `clientes` (
+INSERT INTO `clientes` VALUES
+CREATE TABLE `produtos` (
+INSERT INTO `produtos` VALUES
+CREATE TABLE `vendas` (
+INSERT INTO `vendas` VALUES
