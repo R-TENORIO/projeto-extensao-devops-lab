@@ -1,0 +1,12 @@
+[Thu Dec  3 07:59:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 07:59:01 PM -03 2026] OK: 1.2K
+[Thu Dec  3 08:00:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 08:00:01 PM -03 2026] OK: 1.2K
+[Thu Dec  3 08:01:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 08:01:01 PM -03 2026] OK: 1.2K
+[Thu Dec  3 08:02:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 08:02:01 PM -03 2026] OK: 1.2K
+[Thu Dec  3 08:03:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 08:03:02 PM -03 2026] OK: 1.2K
+[Thu Dec  3 08:04:01 PM -03 2026] Iniciando backup
+[Thu Dec  3 08:04:01 PM -03 2026] OK: 1.2K

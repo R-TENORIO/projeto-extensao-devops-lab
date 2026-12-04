@@ -1,0 +1,3 @@
+erp_lab_2026-12-03_1747.sql.gz: OK
+6d26fa23b3ad0f6f2145d12586c936f4d1a3764b011a818c7cf2d0a1308ecae3  /home/rtenorio/projeto-extensao-devops-lab/backups/erp_lab_2026-12-03_1747.sql.gz
+6d26fa23b3ad0f6f2145d12586c936f4d1a3764b011a818c7cf2d0a1308ecae3  erp_lab_2026-12-03_1747.sql.gz

@@ -1,0 +1,7 @@
+backups/erp_lab_2026-12-03_1747.sql.gz: OK
+[qui. 03 dez 2026 20:22:55 -03] Restauração concluída a partir de backups/erp_lab_2026-12-03_1747.sql.gz
+
+real	0m0,119s
+user	0m0,015s
+sys	0m0,026s
+5	3	6
